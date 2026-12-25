@@ -1,8 +1,18 @@
 # Quality Record Bench
 
-A small benchmark that tests whether AI systems can review quality documents and cite the evidence for each defect. Kalif Shear built it as an original portfolio project.
+A small benchmark that tests whether AI systems can review quality documents and cite the evidence for each defect.
 
 A reviewer reads fictional records and decides whether to return each package for correction. It then cites the record behind each defect. Cases cover batch-record revisions and reviewer independence, QC summary reconciliation and deviation closure. QA practice inspired the setting. Every rule and record is original to this benchmark. The cases involve no biological procedures or real release decisions.
+
+## Results so far
+
+**Control.** On the public practice pack, answering HOLD for every case with no findings gets 9 of 12 decisions right and 0 of 12 cases exactly right. Decision accuracy alone would hide the missing evidence, so the grader reports both scores.
+
+**Pilot.** Three models each answered the same 12 pilot cases once. The pilot used a different pack from the public practice cases. All three models scored 12/12, so the pilot cannot support a ranking.
+
+**Access caveat.** The GPT-6.1 Sol client could read the grading key and earlier answers. Its event stream shows no commands, but the lack of a session log leaves file access unresolved. The other two runs had tools disabled.
+
+[Pilot report](REPORT.md) · [Pilot protocol](REPORT.md#pilot-protocol) · [Recorded pilot results](pilot-results.json)
 
 ## Quick start
 
