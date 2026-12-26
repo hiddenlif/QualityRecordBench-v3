@@ -42,7 +42,10 @@
 
     const rules = Object.entries(source.rules).map(([code, text]) => {
       need(typeof text === "string" && text.trim() !== "", "rule " + code + " has no text");
-      return { code, text: text.replace(/^Flag a ([aeiou])/i, "Flag an $1") };
+      // Improve the practice display without editing any benchmark prompt.
+      let label = text.replace(/^Flag a ([aeiou])/i, "Flag an $1");
+      if (!label.includes(" precedes ")) label = label.replace(" Days are integers.", "");
+      return { code, text: label };
     });
 
     const ids = new Set();

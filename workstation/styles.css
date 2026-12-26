@@ -526,3 +526,14 @@ dialog h3 { margin-top: 24px; font: 400 19px/1.3 var(--serif); }
   .practice-label { clip-path: none; padding: 2px 8px; border: 1px solid var(--accent); background: none; color: var(--accent); }
   .record.is-cited > .record-id { background: none; color: var(--accent); }
 }
+
+/* At narrow widths keep all eight cases within the viewport. */
+@media (max-width: 620px) {
+  .case-strip { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .case-tab { padding: 6px 1px; min-height: 44px; font-size: 13px; gap: 0 4px; grid-template-columns: auto 1fr; }
+  .case-tab .case-state { font-size: 11px; }
+  .case-tab .case-family { overflow-wrap: anywhere; }
+}
+@media (min-width: 470px) and (max-width: 620px) {
+  .case-strip { grid-template-columns: repeat(4,minmax(0,1fr)); }
+}
