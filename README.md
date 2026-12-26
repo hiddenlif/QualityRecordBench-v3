@@ -7,6 +7,20 @@
 </picture>
 </h1>
 
+## Would the cited records survive an audit?
+
+An unfiltered reader got **384 of 1,024** development decisions right. Just **305** included the exact supporting findings. Reversing the rows changed 491 answers. Its total exact score rose by only seven.
+
+**[Read the paper](PAPER.pdf)** · [Text version](PAPER.md) · [Reader files](workstation/index.html) · [Changes](CHANGELOG.md)
+
+**Try it offline.** Extract the full ZIP and open `workstation/index.html` in a browser. Try an audit package and inspect each missed citation. Open [the model study](scoreboard/index.html) to compare the same 32 packages across six checkpoints.
+
+**Verify the result.** From the extracted folder, run `python -m qrb2.dev verify`.
+
+[36-policy comparison](relations/results.json) · [Model results](MODEL_RESULTS.md) · [Held-out summary](REPORT-v2.md)
+
+## Earlier 12-case exercise and pilot
+
 <p align="center"><a href="#quick-start"><b>Start</b></a> · <a href="#what-is-scored"><b>Scoring</b></a> · <a href="REPORT.md"><b>Pilot</b></a> · <a href="pilot-results.json"><b>Results</b></a></p>
 
 **Can an AI reviewer back up each decision with the right evidence?** Quality Record Bench asks a model to review fictional quality records. For every defect it reports, the model must cite the record that supports it.

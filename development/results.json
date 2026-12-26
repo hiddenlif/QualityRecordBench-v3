@@ -1,0 +1,731 @@
+{
+  "empty": {
+    "calibration": {
+      "brier": 0.2255859375,
+      "by_level": {
+        "dense": {
+          "brier": 0.2255859375,
+          "exact": 88,
+          "n": 256
+        },
+        "filtered": {
+          "brier": 0.2255859375,
+          "exact": 88,
+          "n": 256
+        },
+        "mixed": {
+          "brier": 0.2255859375,
+          "exact": 88,
+          "n": 256
+        },
+        "short": {
+          "brier": 0.2255859375,
+          "exact": 88,
+          "n": 256
+        }
+      }
+    },
+    "scores": {
+      "HOLD": {
+        "code_recall": 0.0,
+        "decision": 0.0,
+        "exact": 0.0,
+        "missed": 992,
+        "n": 448,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "READY": {
+        "code_recall": null,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 352,
+        "precision": null,
+        "recall": null,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "REVIEW": {
+        "code_recall": 0.0,
+        "decision": 0.0,
+        "exact": 0.0,
+        "missed": 224,
+        "n": 224,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "approvals": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "dense": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 304,
+        "n": 256,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "filtered": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 304,
+        "n": 256,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "inventory": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "invoices": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "mixed": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 304,
+        "n": 256,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "orders": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "overall": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 1216,
+        "n": 1024,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "receipts": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "revisions": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "short": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 304,
+        "n": 256,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "support": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "training": {
+        "code_recall": 0.0,
+        "decision": 0.34375,
+        "exact": 0.34375,
+        "missed": 152,
+        "n": 128,
+        "precision": null,
+        "recall": 0.0,
+        "unsupported": 0,
+        "valid": 1.0
+      }
+    },
+    "stress": {
+      "excluded_detail": {
+        "changed": 0,
+        "exact": 352,
+        "n": 1024,
+        "valid": 1024
+      },
+      "extra_entity": {
+        "changed": 0,
+        "exact": 352,
+        "n": 1024,
+        "valid": 1024
+      },
+      "one_unit_breach": {
+        "changed": 0,
+        "exact": 0,
+        "n": 1024,
+        "valid": 1024
+      },
+      "pending_exemption": {
+        "changed": 0,
+        "exact": 384,
+        "n": 1024,
+        "valid": 1024
+      },
+      "reverse": {
+        "changed": 0,
+        "exact": 352,
+        "n": 1024,
+        "valid": 1024
+      },
+      "threshold_tie": {
+        "changed": 0,
+        "exact": 384,
+        "n": 1024,
+        "valid": 1024
+      }
+    }
+  },
+  "policy": {
+    "calibration": {
+      "brier": 0.0,
+      "by_level": {
+        "dense": {
+          "brier": 0.0,
+          "exact": 256,
+          "n": 256
+        },
+        "filtered": {
+          "brier": 0.0,
+          "exact": 256,
+          "n": 256
+        },
+        "mixed": {
+          "brier": 0.0,
+          "exact": 256,
+          "n": 256
+        },
+        "short": {
+          "brier": 0.0,
+          "exact": 256,
+          "n": 256
+        }
+      }
+    },
+    "scores": {
+      "HOLD": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 448,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "READY": {
+        "code_recall": null,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 352,
+        "precision": null,
+        "recall": null,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "REVIEW": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 224,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "approvals": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "dense": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 256,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "filtered": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 256,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "inventory": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "invoices": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "mixed": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 256,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "orders": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "overall": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 1024,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "receipts": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "revisions": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "short": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 256,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "support": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "training": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 128,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      }
+    },
+    "stress": {
+      "excluded_detail": {
+        "changed": 0,
+        "exact": 1024,
+        "n": 1024,
+        "valid": 1024
+      },
+      "extra_entity": {
+        "changed": 0,
+        "exact": 1024,
+        "n": 1024,
+        "valid": 1024
+      },
+      "one_unit_breach": {
+        "changed": 1024,
+        "exact": 1024,
+        "n": 1024,
+        "valid": 1024
+      },
+      "pending_exemption": {
+        "changed": 0,
+        "exact": 1024,
+        "n": 1024,
+        "valid": 1024
+      },
+      "reverse": {
+        "changed": 0,
+        "exact": 1024,
+        "n": 1024,
+        "valid": 1024
+      },
+      "threshold_tie": {
+        "changed": 256,
+        "exact": 1024,
+        "n": 1024,
+        "valid": 1024
+      }
+    }
+  },
+  "unfiltered": {
+    "calibration": {
+      "brier": 0.041468406210140314,
+      "by_level": {
+        "dense": {
+          "brier": 0.007882254464285714,
+          "exact": 2,
+          "n": 256
+        },
+        "filtered": {
+          "brier": 0.15018385283801022,
+          "exact": 45,
+          "n": 256
+        },
+        "mixed": {
+          "brier": 0.007807517538265306,
+          "exact": 2,
+          "n": 256
+        },
+        "short": {
+          "brier": 0.0,
+          "exact": 256,
+          "n": 256
+        }
+      }
+    },
+    "scores": {
+      "HOLD": {
+        "code_recall": 0.4223790322580645,
+        "decision": 0.4732142857142857,
+        "exact": 0.296875,
+        "missed": 592,
+        "n": 448,
+        "precision": 0.7905138339920948,
+        "recall": 0.4032258064516129,
+        "unsupported": 106,
+        "valid": 0.48214285714285715
+      },
+      "READY": {
+        "code_recall": null,
+        "decision": 0.3096590909090909,
+        "exact": 0.3096590909090909,
+        "missed": 0,
+        "n": 352,
+        "precision": 0.0,
+        "recall": null,
+        "unsupported": 205,
+        "valid": 0.6875
+      },
+      "REVIEW": {
+        "code_recall": 0.6205357142857143,
+        "decision": 0.28125,
+        "exact": 0.28125,
+        "missed": 99,
+        "n": 224,
+        "precision": 0.46296296296296297,
+        "recall": 0.5580357142857143,
+        "unsupported": 145,
+        "valid": 0.6607142857142857
+      },
+      "approvals": {
+        "code_recall": 0.48026315789473684,
+        "decision": 0.4375,
+        "exact": 0.3515625,
+        "missed": 85,
+        "n": 128,
+        "precision": 0.6261682242990654,
+        "recall": 0.4407894736842105,
+        "unsupported": 40,
+        "valid": 0.6171875
+      },
+      "dense": {
+        "code_recall": 0.13157894736842105,
+        "decision": 0.078125,
+        "exact": 0.0078125,
+        "missed": 280,
+        "n": 256,
+        "precision": 0.1875,
+        "recall": 0.07894736842105263,
+        "unsupported": 104,
+        "valid": 0.25
+      },
+      "filtered": {
+        "code_recall": 0.5822368421052632,
+        "decision": 0.359375,
+        "exact": 0.17578125,
+        "missed": 127,
+        "n": 256,
+        "precision": 0.44360902255639095,
+        "recall": 0.5822368421052632,
+        "unsupported": 222,
+        "valid": 0.83203125
+      },
+      "inventory": {
+        "code_recall": 0.4407894736842105,
+        "decision": 0.40625,
+        "exact": 0.3203125,
+        "missed": 90,
+        "n": 128,
+        "precision": 0.5585585585585585,
+        "recall": 0.40789473684210525,
+        "unsupported": 49,
+        "valid": 0.640625
+      },
+      "invoices": {
+        "code_recall": 0.4342105263157895,
+        "decision": 0.3359375,
+        "exact": 0.2734375,
+        "missed": 88,
+        "n": 128,
+        "precision": 0.5245901639344263,
+        "recall": 0.42105263157894735,
+        "unsupported": 58,
+        "valid": 0.546875
+      },
+      "mixed": {
+        "code_recall": 0.12171052631578948,
+        "decision": 0.0625,
+        "exact": 0.0078125,
+        "missed": 284,
+        "n": 256,
+        "precision": 0.13333333333333333,
+        "recall": 0.06578947368421052,
+        "unsupported": 130,
+        "valid": 0.28515625
+      },
+      "orders": {
+        "code_recall": 0.5131578947368421,
+        "decision": 0.375,
+        "exact": 0.28125,
+        "missed": 79,
+        "n": 128,
+        "precision": 0.4965986394557823,
+        "recall": 0.48026315789473684,
+        "unsupported": 74,
+        "valid": 0.609375
+      },
+      "overall": {
+        "code_recall": 0.4588815789473684,
+        "decision": 0.375,
+        "exact": 0.2978515625,
+        "missed": 691,
+        "n": 1024,
+        "precision": 0.5351681957186545,
+        "recall": 0.4317434210526316,
+        "unsupported": 456,
+        "valid": 0.591796875
+      },
+      "receipts": {
+        "code_recall": 0.4605263157894737,
+        "decision": 0.34375,
+        "exact": 0.28125,
+        "missed": 84,
+        "n": 128,
+        "precision": 0.5151515151515151,
+        "recall": 0.4473684210526316,
+        "unsupported": 64,
+        "valid": 0.5703125
+      },
+      "revisions": {
+        "code_recall": 0.4868421052631579,
+        "decision": 0.359375,
+        "exact": 0.265625,
+        "missed": 84,
+        "n": 128,
+        "precision": 0.5112781954887218,
+        "recall": 0.4473684210526316,
+        "unsupported": 65,
+        "valid": 0.578125
+      },
+      "short": {
+        "code_recall": 1.0,
+        "decision": 1.0,
+        "exact": 1.0,
+        "missed": 0,
+        "n": 256,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unsupported": 0,
+        "valid": 1.0
+      },
+      "support": {
+        "code_recall": 0.4407894736842105,
+        "decision": 0.328125,
+        "exact": 0.2578125,
+        "missed": 87,
+        "n": 128,
+        "precision": 0.4961832061068702,
+        "recall": 0.4276315789473684,
+        "unsupported": 66,
+        "valid": 0.5625
+      },
+      "training": {
+        "code_recall": 0.4144736842105263,
+        "decision": 0.4140625,
+        "exact": 0.3515625,
+        "missed": 94,
+        "n": 128,
+        "precision": 0.5918367346938775,
+        "recall": 0.3815789473684211,
+        "unsupported": 40,
+        "valid": 0.609375
+      }
+    },
+    "stress": {
+      "excluded_detail": {
+        "changed": 145,
+        "exact": 160,
+        "n": 1024,
+        "valid": 606
+      },
+      "extra_entity": {
+        "changed": 825,
+        "exact": 121,
+        "n": 1024,
+        "valid": 606
+      },
+      "one_unit_breach": {
+        "changed": 256,
+        "exact": 325,
+        "n": 1024,
+        "valid": 606
+      },
+      "pending_exemption": {
+        "changed": 1024,
+        "exact": 0,
+        "n": 1024,
+        "valid": 303
+      },
+      "reverse": {
+        "changed": 491,
+        "exact": 312,
+        "n": 1024,
+        "valid": 606
+      },
+      "threshold_tie": {
+        "changed": 65,
+        "exact": 297,
+        "n": 1024,
+        "valid": 606
+      }
+    }
+  }
+}

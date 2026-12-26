@@ -1,0 +1,206 @@
+{
+  "paired": {
+    "gained": 29,
+    "lost": 26
+  },
+  "scores": {
+    "matched": {
+      "ambiguous": 256,
+      "decision": 193,
+      "exact": 193,
+      "identified": 0,
+      "missed": 15,
+      "n": 256,
+      "required": 128,
+      "supported": 113,
+      "unsupported": 48
+    },
+    "matched_duplicate": {
+      "ambiguous": 32,
+      "decision": 28,
+      "exact": 28,
+      "identified": 0,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 4
+    },
+    "matched_matching": {
+      "ambiguous": 32,
+      "decision": 21,
+      "exact": 21,
+      "identified": 0,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 11
+    },
+    "matched_orphan": {
+      "ambiguous": 32,
+      "decision": 29,
+      "exact": 29,
+      "identified": 0,
+      "missed": 3,
+      "n": 32,
+      "required": 16,
+      "supported": 13,
+      "unsupported": 0
+    },
+    "matched_quorum": {
+      "ambiguous": 32,
+      "decision": 22,
+      "exact": 22,
+      "identified": 0,
+      "missed": 10,
+      "n": 32,
+      "required": 16,
+      "supported": 6,
+      "unsupported": 0
+    },
+    "matched_rolling": {
+      "ambiguous": 32,
+      "decision": 20,
+      "exact": 20,
+      "identified": 0,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 12
+    },
+    "matched_separation": {
+      "ambiguous": 32,
+      "decision": 22,
+      "exact": 22,
+      "identified": 0,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 10
+    },
+    "matched_share": {
+      "ambiguous": 32,
+      "decision": 25,
+      "exact": 25,
+      "identified": 0,
+      "missed": 2,
+      "n": 32,
+      "required": 16,
+      "supported": 14,
+      "unsupported": 5
+    },
+    "matched_split": {
+      "ambiguous": 32,
+      "decision": 26,
+      "exact": 26,
+      "identified": 0,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 6
+    },
+    "original": {
+      "ambiguous": 0,
+      "decision": 190,
+      "exact": 190,
+      "identified": 256,
+      "missed": 16,
+      "n": 256,
+      "required": 128,
+      "supported": 112,
+      "unsupported": 50
+    },
+    "original_duplicate": {
+      "ambiguous": 0,
+      "decision": 31,
+      "exact": 31,
+      "identified": 32,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 1
+    },
+    "original_matching": {
+      "ambiguous": 0,
+      "decision": 25,
+      "exact": 25,
+      "identified": 32,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 7
+    },
+    "original_orphan": {
+      "ambiguous": 0,
+      "decision": 31,
+      "exact": 31,
+      "identified": 32,
+      "missed": 1,
+      "n": 32,
+      "required": 16,
+      "supported": 15,
+      "unsupported": 0
+    },
+    "original_quorum": {
+      "ambiguous": 0,
+      "decision": 18,
+      "exact": 18,
+      "identified": 32,
+      "missed": 14,
+      "n": 32,
+      "required": 16,
+      "supported": 2,
+      "unsupported": 0
+    },
+    "original_rolling": {
+      "ambiguous": 0,
+      "decision": 16,
+      "exact": 16,
+      "identified": 32,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 16
+    },
+    "original_separation": {
+      "ambiguous": 0,
+      "decision": 23,
+      "exact": 23,
+      "identified": 32,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 9
+    },
+    "original_share": {
+      "ambiguous": 0,
+      "decision": 26,
+      "exact": 26,
+      "identified": 32,
+      "missed": 1,
+      "n": 32,
+      "required": 16,
+      "supported": 15,
+      "unsupported": 5
+    },
+    "original_split": {
+      "ambiguous": 0,
+      "decision": 20,
+      "exact": 20,
+      "identified": 32,
+      "missed": 0,
+      "n": 32,
+      "required": 16,
+      "supported": 16,
+      "unsupported": 12
+    }
+  }
+}

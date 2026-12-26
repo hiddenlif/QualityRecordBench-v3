@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; font-src 'none'; media-src 'none'; img-src data:">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Practice workspace | Quality Record Bench</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 9h11M3 26h18' stroke='%2324518A' stroke-opacity='.5' stroke-width='3.5'/%3E%3Cpath d='M3 17.5h26' stroke='%2324518A' stroke-width='4'/%3E%3Cpath d='M18 3h10v14.5H18z' fill='%2324518A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#records-title">Skip to records</a>
+<a class="skip" href="#review">Skip to review</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M3 9h11M3 26h18" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3.5"/>
+      <path d="M3 17.5h26" fill="none" stroke="currentColor" stroke-width="4"/>
+      <path d="M18 3h10v14.5H18z" fill="currentColor"/>
+    </svg>
+    <span class="brand-name">Quality Record Bench</span>
+    <span class="practice-label">Practice only</span>
+  </div>
+  <div class="tools">
+    <button type="button" class="button quiet" id="open-guide">Guide</button>
+    <button type="button" class="button quiet" id="toggle-theme">Dark mode</button>
+    <button type="button" class="button quiet" id="print">Print</button>
+    <button type="button" class="button quiet" id="open-reset">Reset session</button>
+    <button type="button" class="button" id="export">Export JSON</button>
+  </div>
+</header>
+
+<main id="main">
+  <noscript>
+    <section class="problem">
+      <h1>JavaScript is off</h1>
+      <p>This workspace runs in your browser from local files. Turn on JavaScript for this page to open the practice cases.</p>
+    </section>
+  </noscript>
+
+  <section class="problem" id="problem" hidden>
+    <h1 id="problem-title" tabindex="-1"></h1>
+    <p id="problem-text"></p>
+    <ul id="problem-list"></ul>
+  </section>
+
+  <div id="app" hidden>
+    <details class="skipped" id="skipped" hidden>
+      <summary id="skipped-title"></summary>
+      <ul id="skipped-list"></ul>
+    </details>
+
+    <nav class="cases" aria-label="Practice cases">
+      <ol class="case-strip" id="case-strip"></ol>
+    </nav>
+
+    <div class="case-head">
+      <div>
+        <h1 id="case-title" tabindex="-1"></h1>
+        <p class="case-meta" id="case-meta"></p>
+      </div>
+      <div class="case-side">
+        <p class="session-score" id="session-score"></p>
+        <div class="case-step">
+          <button type="button" class="button quiet" id="previous">Previous</button>
+          <button type="button" class="button quiet" id="next">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="workspace" id="workspace">
+      <svg class="threads" id="threads" aria-hidden="true" focusable="false"></svg>
+
+      <section class="rules" aria-labelledby="rules-title">
+        <h2 id="rules-title">Rules</h2>
+        <p class="lead" id="rules-lead"></p>
+        <ol class="rule-list" id="rule-list"></ol>
+      </section>
+
+      <section class="records" aria-labelledby="records-title">
+        <div class="records-head">
+          <h2 id="records-title" tabindex="-1">Source records</h2>
+          <p class="count" id="record-count" role="status"></p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter records">
+          <label class="filter-text">Find
+            <input type="search" id="filter-text" autocomplete="off" spellcheck="false" placeholder="Search">
+          </label>
+          <label>Kind
+            <select id="filter-kind"></select>
+          </label>
+          <label>Entity
+            <select id="filter-entity"></select>
+          </label>
+          <button type="button" class="button quiet" id="filter-clear">Clear</button>
+        </div>
+        <ul class="record-list" id="record-list"></ul>
+        <div class="empty" id="records-empty" hidden>
+          <p id="records-empty-text"></p>
+          <button type="button" class="button" id="records-empty-clear">Clear filters</button>
+        </div>
+      </section>
+
+      <section class="review" id="review" tabindex="-1" aria-labelledby="review-title">
+        <h2 id="review-title" tabindex="-1">Your review</h2>
+
+        <div id="review-form">
+          <fieldset class="decisions" id="decisions">
+            <legend>Decision</legend>
+            <label class="decision">
+              <input type="radio" name="decision" value="READY">
+              <span class="decision-name">READY</span>
+              <span class="decision-text">No rule is triggered.</span>
+            </label>
+            <label class="decision">
+              <input type="radio" name="decision" value="HOLD">
+              <span class="decision-name">HOLD</span>
+              <span class="decision-text">At least one rule is broken.</span>
+            </label>
+            <label class="decision">
+              <input type="radio" name="decision" value="REVIEW">
+              <span class="decision-name">REVIEW</span>
+              <span class="decision-text">Only missing-data rules are triggered.</span>
+            </label>
+          </fieldset>
+
+          <h3 id="findings-title">Findings</h3>
+          <p class="empty-note" id="findings-empty">None yet. Choose <b>Cite record</b> beside a rule, then choose a record ID.</p>
+          <ul class="finding-list" id="finding-list" aria-labelledby="findings-title"></ul>
+
+          <p class="hint" id="hint" hidden></p>
+          <p class="error" id="submit-error" role="alert" hidden></p>
+          <div class="actions">
+            <button type="button" class="button primary" id="submit">Submit review</button>
+            <button type="button" class="button quiet" id="undo">Undo</button>
+            <button type="button" class="button quiet" id="reset-case">Reset case</button>
+          </div>
+        </div>
+
+        <div id="result" hidden></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<div class="bar" id="bar" role="group" aria-label="Citation in progress" hidden>
+  <p id="bar-text"></p>
+  <button type="button" class="button quiet" id="bar-undo">Undo</button>
+  <button type="button" class="button quiet" id="bar-close">Cancel</button>
+</div>
+
+<p class="sr-only" id="live" role="status"></p>
+
+<dialog id="guide" aria-labelledby="guide-title">
+  <div class="dialog-head">
+    <h2 id="guide-title">How to review a case</h2>
+    <button type="button" class="button quiet" data-close>Close</button>
+  </div>
+
+  <ol class="steps">
+    <li><b>Find the subject.</b> The case title names it. Check only records whose entity equals that number.</li>
+    <li><b>Apply each rule.</b> A rule that starts with “Require” is broken when its condition fails. A missing-data rule is triggered by a <code>null</code> value.</li>
+    <li><b>Cite the evidence.</b> Choose <b>Cite record</b> beside a triggered rule, then choose the ID of the record the rule tells you to cite. You can also start with the record. Each rule is listed once.</li>
+    <li><b>Choose a decision and submit.</b> The reference answer appears after you submit.</li>
+  </ol>
+
+  <h3>Decisions</h3>
+  <dl class="terms">
+    <div><dt>HOLD</dt><dd>At least one rule is broken. HOLD takes priority when data is missing too.</dd></div>
+    <div><dt>REVIEW</dt><dd>Information is insufficient. Only missing-data rules are triggered.</dd></div>
+    <div><dt>READY</dt><dd>No rule is triggered. The findings list stays empty.</dd></div>
+  </dl>
+
+  <h3>Reading the records</h3>
+  <p>Some rules compare two values on the same row. A field named <code>from</code> holds the routing, contract or register value for that comparison.</p>
+
+  <h3>Practice scores</h3>
+  <dl class="terms">
+    <div><dt>Decision</dt><dd>Your decision equals the reference decision.</dd></div>
+    <div><dt>Exact match</dt><dd>The decision matches. Your rule and record pairs are the same set as the reference pairs. Order is ignored.</dd></div>
+  </dl>
+  <p>The session score counts your first attempt at each case because the reference is visible afterward. Reference answers are stored as plain text in <code>practice.js</code>, so use these scores for learning the task.</p>
+
+  <h3>Keyboard</h3>
+  <dl class="terms">
+    <div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Move between rules or between record IDs</dd></div>
+    <div><dt><kbd>Enter</kbd></dt><dd>Choose the focused rule or record</dd></div>
+    <div><dt><kbd>Esc</kbd></dt><dd>Cancel a citation in progress</dd></div>
+    <div><dt><kbd>Ctrl</kbd> <kbd>Z</kbd></dt><dd>Undo the last selection (<kbd>⌘</kbd> <kbd>Z</kbd> on a Mac)</dd></div>
+  </dl>
+
+  <h3>Your data</h3>
+  <p>Your session stays in this browser tab. Reloading or closing the page clears it. <b>Export JSON</b> saves a copy to your device. All cases are fictional administrative records.</p>
+</dialog>
+
+<dialog id="reset-dialog" class="small" aria-labelledby="reset-title" aria-describedby="reset-text">
+  <h2 id="reset-title">Reset the whole session?</h2>
+  <p id="reset-text">This clears every selection, submission and score in this tab. Export the session first to keep a copy.</p>
+  <div class="actions">
+    <button type="button" class="button primary" id="confirm-reset">Reset session</button>
+    <button type="button" class="button quiet" data-close>Keep working</button>
+  </div>
+</dialog>
+
+<script src="practice.js"></script>
+<script src="review.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

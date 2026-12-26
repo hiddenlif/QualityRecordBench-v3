@@ -1,0 +1,14 @@
+{
+  "practice/v2.json": "b41845fdb90e789a672787fe881b19bc9e501f9afd44877b64e70ce9dae76d49",
+  "PROTOCOL-v2.md": "83030f61d3dd218d5827e48f4daf7d6b166e8e554d66d393385296b7fb9ab6aa",
+  "qrb2/grade.py": "bc6cf8d8cd5f8db28818c314ef9c50056a60824c9ddf6bf52a02a088cacf939c",
+  "qrb2/protocol.py": "14b8546ea9e2eb9e4b7820ba17c586b3fb5cd6279f6fa8d4db6a198ae6f18821",
+  "private/v2/audit.py": "05a0671f8607a0d7f5db30e94315740ad44d43b637a52363400d938dae828650",
+  "private/v2/build.py": "a8522c2683475ce40fb84299e5eca21363ade2760fd8788fcf7410421a7589fa",
+  "private/v2/evaluate.py": "8da3aa82893786ea3550c1559f334e9fad408fc09c46e61615a7cf4c40119ceb",
+  "private/v2/verify.py": "9cc36c4621b8bff060ed872efe73d7e92073a7a8cbf880331e6b9aa5ba4a124e",
+  "private/v2/development.jsonl": "3476068e1b9fb0e84c4cbc52648f00a3852b94fef7b617aeaa5d5ac0d7e26059",
+  "private/v2/development.keys.jsonl": "fc5a6eb7c03dc67c37c82ceab7552361c894a1f9214676cf79e7a87e8c1e26b8",
+  "private/v2/heldout.jsonl": "4e1278880ebb3c7583b34f93fe84010ff48f3253f69bfe9d659bfb55b9407a03",
+  "private/v2/heldout.keys.jsonl": "fb129d23dddfec85d300d05be6e56fc0a41a2185d9649f8817bda2ed0e091c3b"
+}

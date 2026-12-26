@@ -1,0 +1,1436 @@
+{
+  "cases_sha256": "20a7ffed2d4ed347ae5941a7e3f6ea96ee44357ddf2a5b942e8553de9a1637a2",
+  "counts": {
+    "local": {
+      "accounts": {
+        "decision": 144,
+        "exact": 144,
+        "missed": 48,
+        "n": 192,
+        "required": 96,
+        "supported": 48,
+        "unsupported": 0
+      },
+      "alternate": {
+        "decision": 48,
+        "exact": 48,
+        "missed": 240,
+        "n": 288,
+        "required": 288,
+        "supported": 48,
+        "unsupported": 0
+      },
+      "asof": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "boundary": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "business": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "calendar": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "capacity": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "changes": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "checksum": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "clean": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "closure": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "conservation": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "conversion": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "coordination": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "coverage": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "cycle": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "duplicate": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "exclusive": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "fault": {
+        "decision": 48,
+        "exact": 48,
+        "missed": 240,
+        "n": 288,
+        "required": 288,
+        "supported": 48,
+        "unsupported": 0
+      },
+      "grammar": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "handover": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "identity": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "inheritance": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "matching": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "median": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "month_end": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "multiset": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "orphan": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "overall": {
+        "decision": 672,
+        "exact": 672,
+        "missed": 480,
+        "n": 1152,
+        "required": 576,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "overdraft": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "override": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "permissions": {
+        "decision": 128,
+        "exact": 128,
+        "missed": 64,
+        "n": 192,
+        "required": 96,
+        "supported": 32,
+        "unsupported": 0
+      },
+      "precedence": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "quorum": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "reconciliation": {
+        "decision": 112,
+        "exact": 112,
+        "missed": 80,
+        "n": 192,
+        "required": 96,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "remainder": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "revision": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "rolling": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "rounding": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "route": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "separation": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "share": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "split": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "streak": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "tiers": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "transition": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "weighted": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      }
+    },
+    "pooled": {
+      "accounts": {
+        "decision": 42,
+        "exact": 42,
+        "missed": 1,
+        "n": 64,
+        "required": 32,
+        "supported": 31,
+        "unsupported": 21
+      },
+      "alternate": {
+        "decision": 57,
+        "exact": 57,
+        "missed": 7,
+        "n": 64,
+        "required": 64,
+        "supported": 57,
+        "unsupported": 0
+      },
+      "boundary": {
+        "decision": 37,
+        "exact": 37,
+        "missed": 0,
+        "n": 64,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 27
+      },
+      "clean": {
+        "decision": 41,
+        "exact": 41,
+        "missed": 0,
+        "n": 64,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 23
+      },
+      "coordination": {
+        "decision": 20,
+        "exact": 20,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 12
+      },
+      "duplicate": {
+        "decision": 31,
+        "exact": 31,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 1
+      },
+      "fault": {
+        "decision": 55,
+        "exact": 55,
+        "missed": 9,
+        "n": 64,
+        "required": 64,
+        "supported": 55,
+        "unsupported": 0
+      },
+      "identity": {
+        "decision": 110,
+        "exact": 110,
+        "missed": 1,
+        "n": 128,
+        "required": 64,
+        "supported": 63,
+        "unsupported": 17
+      },
+      "matching": {
+        "decision": 25,
+        "exact": 25,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 7
+      },
+      "orphan": {
+        "decision": 31,
+        "exact": 31,
+        "missed": 1,
+        "n": 32,
+        "required": 16,
+        "supported": 15,
+        "unsupported": 0
+      },
+      "overall": {
+        "decision": 190,
+        "exact": 190,
+        "missed": 16,
+        "n": 256,
+        "required": 128,
+        "supported": 112,
+        "unsupported": 50
+      },
+      "permissions": {
+        "decision": 18,
+        "exact": 18,
+        "missed": 14,
+        "n": 32,
+        "required": 16,
+        "supported": 2,
+        "unsupported": 0
+      },
+      "quorum": {
+        "decision": 18,
+        "exact": 18,
+        "missed": 14,
+        "n": 32,
+        "required": 16,
+        "supported": 2,
+        "unsupported": 0
+      },
+      "rolling": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 16
+      },
+      "separation": {
+        "decision": 23,
+        "exact": 23,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 9
+      },
+      "share": {
+        "decision": 26,
+        "exact": 26,
+        "missed": 1,
+        "n": 32,
+        "required": 16,
+        "supported": 15,
+        "unsupported": 5
+      },
+      "split": {
+        "decision": 20,
+        "exact": 20,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 12
+      }
+    },
+    "reader": {
+      "accounts": {
+        "decision": 192,
+        "exact": 192,
+        "missed": 0,
+        "n": 192,
+        "required": 96,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "alternate": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 288,
+        "supported": 288,
+        "unsupported": 0
+      },
+      "asof": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "boundary": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "business": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "calendar": {
+        "decision": 192,
+        "exact": 192,
+        "missed": 0,
+        "n": 192,
+        "required": 96,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "capacity": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "changes": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "checksum": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "clean": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "closure": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "conservation": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "conversion": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "coordination": {
+        "decision": 192,
+        "exact": 192,
+        "missed": 0,
+        "n": 192,
+        "required": 96,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "coverage": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "cycle": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "duplicate": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "exclusive": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "fault": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 288,
+        "supported": 288,
+        "unsupported": 0
+      },
+      "grammar": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "handover": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "identity": {
+        "decision": 192,
+        "exact": 192,
+        "missed": 0,
+        "n": 192,
+        "required": 96,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "inheritance": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "matching": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "median": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "month_end": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "multiset": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "orphan": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "overall": {
+        "decision": 1152,
+        "exact": 1152,
+        "missed": 0,
+        "n": 1152,
+        "required": 576,
+        "supported": 576,
+        "unsupported": 0
+      },
+      "overdraft": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "override": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "permissions": {
+        "decision": 192,
+        "exact": 192,
+        "missed": 0,
+        "n": 192,
+        "required": 96,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "precedence": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "quorum": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "reconciliation": {
+        "decision": 192,
+        "exact": 192,
+        "missed": 0,
+        "n": 192,
+        "required": 96,
+        "supported": 96,
+        "unsupported": 0
+      },
+      "remainder": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "revision": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "rolling": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "rounding": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "route": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "separation": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "share": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "split": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "streak": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "tiers": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "transition": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      },
+      "weighted": {
+        "decision": 32,
+        "exact": 32,
+        "missed": 0,
+        "n": 32,
+        "required": 16,
+        "supported": 16,
+        "unsupported": 0
+      }
+    },
+    "ready": {
+      "accounts": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "alternate": {
+        "decision": 0,
+        "exact": 0,
+        "missed": 288,
+        "n": 288,
+        "required": 288,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "asof": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "boundary": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "business": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "calendar": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "capacity": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "changes": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "checksum": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "clean": {
+        "decision": 288,
+        "exact": 288,
+        "missed": 0,
+        "n": 288,
+        "required": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "closure": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "conservation": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "conversion": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "coordination": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "coverage": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "cycle": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "duplicate": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "exclusive": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "fault": {
+        "decision": 0,
+        "exact": 0,
+        "missed": 288,
+        "n": 288,
+        "required": 288,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "grammar": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "handover": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "identity": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "inheritance": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "matching": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "median": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "month_end": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "multiset": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "orphan": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "overall": {
+        "decision": 576,
+        "exact": 576,
+        "missed": 576,
+        "n": 1152,
+        "required": 576,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "overdraft": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "override": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "permissions": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "precedence": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "quorum": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "reconciliation": {
+        "decision": 96,
+        "exact": 96,
+        "missed": 96,
+        "n": 192,
+        "required": 96,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "remainder": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "revision": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "rolling": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "rounding": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "route": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "separation": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "share": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "split": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "streak": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "tiers": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "transition": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "weighted": {
+        "decision": 16,
+        "exact": 16,
+        "missed": 16,
+        "n": 32,
+        "required": 16,
+        "supported": 0,
+        "unsupported": 0
+      }
+    }
+  },
+  "mechanisms": 36
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; img-src data:">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<title>Model measurements | Quality Record Bench</title>
+<script defer src="measures.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#filters">Skip to filters</a>
+<header>
+  <div class="brand">
+    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M3 9h11M3 26h18" stroke="currentColor" stroke-opacity=".5" stroke-width="3.5"/>
+      <path d="M3 17.5h26" stroke="currentColor" stroke-width="4"/>
+      <path d="M18 3h10v14.5H18z" fill="currentColor"/>
+    </svg>
+    Quality Record Bench
+    <span>Model study</span>
+  </div>
+  <nav aria-label="Resources">
+    <a href="../workstation/index.html">Practice workspace</a>
+    <a href="#guide">Guide</a>
+    <button id="theme" type="button">Dark mode</button>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div>
+      <h1>Audit decisions and evidence</h1>
+      <p>Six checkpoints reviewed the same 32 held-out packages, one per family and difficulty level. An exact answer needs the right decision and the full set of rule codes and row citations.</p>
+    </div>
+    <aside aria-live="polite">
+      <div id="maximum"></div>
+      <div id="max-label">Highest exact count in view</div>
+    </aside>
+  </div>
+  <noscript>This local view requires JavaScript.</noscript>
+  <div id="filters" role="group" aria-label="Select study measurements">
+    <label>Checkpoint<select id="model"><option value="">All checkpoints</option></select></label>
+    <label>Package group<select id="subset"><option value="">All 32 packages</option>
+      <optgroup label="Document family · 4 each" id="family"></optgroup>
+      <optgroup label="Difficulty · 8 each" id="level"></optgroup>
+    </select></label>
+    <label>Run<select id="run">
+      <option value="0">Greedy · primary</option>
+      <option value="1">Sample · seed 29</option>
+      <option value="2">Sample · seed 71</option>
+    </select></label>
+    <button id="reset" type="button">Reset</button>
+  </div>
+  <p id="scope" aria-live="polite"></p>
+  <section aria-labelledby="chart-title">
+    <div class="section-title">
+      <h2 id="chart-title">From valid format to exact audit</h2>
+      <span id="scale"></span>
+    </div>
+    <div id="chart"></div>
+    <p class="note" id="interpretation"></p>
+  </section>
+  <section aria-labelledby="evidence-title">
+    <h2 id="evidence-title">Citation quality</h2>
+    <p class="sub">Each finding pairs one rule code with one row ID. A wrong row creates one unsupported prediction and one missed finding.</p>
+    <div id="citations"></div>
+    <p class="note">A dash means no denominator. Invalid answers add zero predicted pairs and miss every required finding. Read precision alongside format validity.</p>
+  </section>
+  <section aria-labelledby="paired-title">
+    <h2 id="paired-title">Same packages, three runs</h2>
+    <p class="sub">Each cell shows exact answers followed by responses that used all 128 tokens without an end token. A switch means the same package gained or lost exact credit across runs.</p>
+    <div id="paired"></div>
+    <p class="note">Switches are available overall and by family. A response at the cap may still be complete. Each column uses the same packages once.</p>
+  </section>
+  <section id="guide" tabindex="-1" aria-labelledby="guide-title">
+    <h2 id="guide-title">Guide to the measurements</h2>
+    <div class="columns">
+      <div>
+        <h3>Reading the run</h3>
+        <p>Greedy decoding was primary. Two paired draws used temperature 0.25 and top-p 0.95 in batches of eight. The 7B checkpoints used NF4. The others used bfloat16. Model size and precision vary together.</p>
+        <p>Valid means the response passed the schema. Decision credit requires a valid response. At zero validity, the decision and exact scores are both zero. The scores alone cannot tell us which decision the model intended.</p>
+        <p>One family contains four packages. One level contains eight. Select either a family or a level. These small counts describe this study and cannot establish a model ranking.</p>
+      </div>
+      <div>
+        <h3>Separate deterministic experiments</h3>
+        <p>Development used 1,024 packages. The unfiltered reader matched 305 exactly. The policy interpreter matched all 1,024. <a href="../development/REPLAY.md">Development replay</a></p>
+        <p>The relations challenge used 1,152 packages across 36 policies. Its scoped checker matched every injected answer. Pooling details across entities matched 190 of the 256 cases in its eight-policy subset. <a href="../relations/GUIDE.md">Relations guide</a></p>
+        <p>These experiments use their own denominators. All model measurements above come from the separate 32-package study. <a href="../MODEL_PROTOCOL.md">Model protocol</a> · <a href="../MODEL_RESULTS.md">Study results</a></p>
+      </div>
+    </div>
+    <a href="#filters">Back to filters ↑</a>
+  </section>
+</main>
+</body>
+</html>

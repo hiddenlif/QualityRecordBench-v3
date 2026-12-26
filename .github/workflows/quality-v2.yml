@@ -1,0 +1,21 @@
+name: Administrative record checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  practice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests
+      - run: python -m qrb2.dev verify
+      - run: python -m qrb2.dev example predictions.jsonl
+      - run: python -m qrb2.dev score predictions.jsonl
+      - run: python -m qrb2.relations verify
+      - run: python -m qrb2.relations.scope_probe --check
+      - run: python -m qrb2.relations export administrative.jsonl
+      - run: python -m qrb2.relations example ready.jsonl
+      - run: python -m qrb2.relations score ready.jsonl
