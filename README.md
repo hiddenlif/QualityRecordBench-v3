@@ -1,18 +1,34 @@
-# Quality Record Bench
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="Quality Record Bench. A citation connects a review to its source record in this schematic.">
+</picture>
+</h1>
 
-A small benchmark that tests whether AI systems can review quality documents and cite the evidence for each defect.
+<p align="center"><a href="#quick-start"><b>Start</b></a> · <a href="#what-is-scored"><b>Scoring</b></a> · <a href="REPORT.md"><b>Pilot</b></a> · <a href="pilot-results.json"><b>Results</b></a></p>
 
-A reviewer reads fictional records and decides whether to return each package for correction. It then cites the record behind each defect. Cases cover batch-record revisions and reviewer independence, QC summary reconciliation and deviation closure. QA practice inspired the setting. Every rule and record is original to this benchmark. The cases involve no biological procedures or real release decisions.
+**Can an AI reviewer back up each decision with the right evidence?** Quality Record Bench asks a model to review fictional quality records. For every defect it reports, the model must cite the record that supports it.
 
-## Results so far
+## What decision accuracy misses
 
-**Control.** On the public practice pack, answering HOLD for every case with no findings gets 9 of 12 decisions right and 0 of 12 cases exactly right. Decision accuracy alone would hide the missing evidence, so the grader reports both scores.
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/practice-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/practice-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/practice-dark.svg">
+  <img src="docs/repository/practice.svg" width="100%" alt="Always choosing HOLD with no findings gets 9 of 12 decisions right and 0 of 12 cases exactly right.">
+</picture>
 
-**Pilot.** Three models each answered the same 12 pilot cases once. The pilot used a different pack from the public practice cases. All three models scored 12/12, so the pilot cannot support a ranking.
+Always choosing HOLD without citing any evidence gets **9 of 12 decisions right**. It earns **zero exact matches**. The [control tests](REPORT.md#controls) show how a single citation to the wrong row costs one exact match even when all 12 decisions are correct.
 
-**Access caveat.** The GPT-6.1 Sol client could read the grading key and earlier answers. Its event stream shows no commands, but the lack of a session log leaves file access unresolved. The other two runs had tools disabled.
+### Pilot on a separate set of cases
 
-[Pilot report](REPORT.md) · [Pilot protocol](REPORT.md#pilot-protocol) · [Recorded pilot results](pilot-results.json)
+Three models each reviewed the same 12 pilot cases once. All three got **12/12 decisions and 12/12 exact matches**. This pilot cannot support a ranking.
+
+> **Access caveat.** The GPT-6.1 Sol client could read the grading key and earlier answers. Its event stream shows no commands. Without a session log, file access remains unresolved. The other two runs had tools disabled.
+
+[Pilot protocol](REPORT.md#pilot-protocol) · [Recorded results](pilot-results.json)
 
 ## Quick start
 
@@ -36,8 +52,25 @@ Seed 34 is the public practice seed. For an evaluation, generate a new case set 
 
 ## What is scored
 
-A case is an exact match when the decision and the full set of defect-code and evidence-ID pairs agree with the key. Finding order does not matter. A correct decision with wrong findings counts only toward the separate decision score. Unsupported or off-subject findings lose exact credit. A case the submission leaves out scores zero. The grader parses the submission as JSON and never runs it.
+| Check | What counts |
+| --- | --- |
+| Decision | The model correctly chooses READY or HOLD. |
+| Exact match | The decision is correct. Every defect code and its cited evidence ID match the key, with no extra findings. Order does not matter. |
 
-The grader rejects a submission with duplicate case IDs, duplicate findings, duplicate JSON keys or more than 256 KB. One malformed review makes the whole submission invalid.
+A missing case scores zero. The grader parses JSON without executing it. One malformed review invalidates the submission. The grader rejects duplicate case IDs, duplicate findings, duplicate JSON keys and submissions over 256 KB.
 
-See [the pilot report](REPORT.md) for the design, controls, pilot protocol and limits.
+### How the 12 cases are built
+
+Each seed produces four cases per workflow. A filled circle marks a defect in the case design.
+
+| Workflow | Clean | First defect | Second defect | Both |
+| --- | :---: | :---: | :---: | :---: |
+| Batch record | ○ ○ | ● ○ | ○ ● | ● ● |
+| QC summary | ○ ○ | ● ○ | ○ ● | ● ● |
+| Deviation closure | ○ ○ | ● ○ | ○ ● | ● ● |
+
+The [case design](REPORT.md#design) explains which rows count as evidence in each workflow.
+
+The benchmark uses fictional records and original rules inspired by quality assurance practice. It involves no biological procedures or real release decisions.
+
+[Read the full report](REPORT.md) · [Inspect the tests](tests/test_qrb.py)
