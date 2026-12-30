@@ -11,6 +11,15 @@
 
 Qwen2.5 3B, 7B and 14B audited 192 fictional packages. The best exact score was **10 of 192**. An audit counts as exact when the decision, every violation and the cited records are all right. On the 60 packages with no violation each model reported at least one.
 
+| | Exact audits | Right decisions | Clean packages flagged | HOLD packages cleared as READY |
+| --- | ---: | ---: | ---: | ---: |
+| Always READY | 60 of 192 | 60 of 192 | 0 of 60 | 84 of 84 |
+| Qwen2.5 3B | 0 of 192 | 47 of 192 | 60 of 60 | 1 of 84 |
+| Qwen2.5 7B | 0 of 192 | 80 of 192 | 60 of 60 | 0 of 84 |
+| Qwen2.5 14B | 10 of 192 | 64 of 192 | 60 of 60 | 0 of 84 |
+
+Model rows use constrained JSON output and greedy decoding. Always READY is a fixed answer that reads nothing. Always answering HOLD would get 84 decisions right and no exact audit.
+
 [Report](REPORT-v3.md) · [Protocol](PROTOCOL-v3.md) · [Results](results-v3.json)
 
 ```sh
