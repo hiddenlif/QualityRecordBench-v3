@@ -7,6 +7,17 @@
 </picture>
 </h1>
 
+## Version 3: the models found violations in clean files
+
+Qwen2.5 3B, 7B and 14B audited 192 fictional packages. The best exact score was **10 of 192**. An audit counts as exact when the decision, every violation and the cited records are all right. On the 60 packages with no violation each model reported at least one.
+
+[Report](REPORT-v3.md) · [Protocol](PROTOCOL-v3.md) · [Results](results-v3.json)
+
+```sh
+python -m unittest discover -s tests
+python -m qrb3 baselines
+```
+
 ## Would the cited records survive an audit?
 
 An unfiltered reader got **384 of 1,024** development decisions right. Just **305** included the exact supporting findings. Reversing the rows changed 491 answers. Its total exact score rose by only seven.
