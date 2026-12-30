@@ -7,9 +7,9 @@
 </picture>
 </h1>
 
-## Version 3: the models found violations in clean files
+## Version 3: open-weight failure vs. frontier ceiling on 192 packages
 
-Qwen2.5 3B, 7B and 14B audited 192 fictional packages. The best exact score was **10 of 192**. An audit counts as exact when the decision, every violation and the cited records are all right. On the 60 packages with no violation each model reported at least one.
+Qwen2.5 3B, 7B and 14B audited 192 fictional packages. Their best exact score was **10 of 192**, and on the 60 packages with no violation each Qwen model reported at least one. A follow-up check on the exact same frozen prompts and 768-token output limit found a sharp frontier cliff: **Claude Sonnet 5.6** scored **192 of 192**, **GPT-5.5** scored **189 of 192**, and **Claude Haiku 5.5** scored **94 of 192** (`94 of 94` exact on replies that finished before internal thinking tokens hit the 768-token cap). An audit counts as exact when the decision, every violation and the cited records are all right.
 
 | | Exact audits | Right decisions | Clean packages flagged | HOLD packages cleared as READY |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,8 +17,11 @@ Qwen2.5 3B, 7B and 14B audited 192 fictional packages. The best exact score was 
 | Qwen2.5 3B | 0 of 192 | 47 of 192 | 60 of 60 | 1 of 84 |
 | Qwen2.5 7B | 0 of 192 | 80 of 192 | 60 of 60 | 0 of 84 |
 | Qwen2.5 14B | 10 of 192 | 64 of 192 | 60 of 60 | 0 of 84 |
+| Claude Haiku 5.5 | 94 of 192 | 94 of 192 | 0 of 60 | 0 of 84 |
+| GPT-5.5 (2026-04-23) | 189 of 192 | 190 of 192 | 0 of 60 | 0 of 84 |
+| Claude Sonnet 5.6 | 192 of 192 | 192 of 192 | 0 of 60 | 0 of 84 |
 
-Model rows use constrained JSON output and greedy decoding. Always READY is a fixed answer that reads nothing. Always answering HOLD would get 84 decisions right and no exact audit.
+Model rows use constrained JSON output under the same 768-token limit (greedy decoding for Qwen; provider default where temperature is deprecated on frontier reasoning models). Always READY is a fixed answer that reads nothing. Always answering HOLD would get 84 decisions right and no exact audit.
 
 [Report](REPORT-v3.md) · [Protocol](PROTOCOL-v3.md) · [Results](results-v3.json)
 

@@ -1,6 +1,8 @@
 # QualityRecordBench v3 report
 
-Qwen2.5 3B, 7B and 14B audited 192 fictional packages. The best exact score was 10 of 192, from 14B with constrained output. Every fixed rule had a higher exact score than every model. All three models reported violations in every file that had none.
+Qwen2.5 3B, 7B and 14B audited 192 fictional packages. Their best exact score was 10 of 192, from 14B with constrained output. Every fixed rule had a higher exact score than every Qwen model, and all three Qwen models reported violations in every file that had none.
+
+A follow-up frontier check ran three commercial reasoning models (`Claude Haiku 5.5`, `Claude Sonnet 5.6`, and `GPT-5.5 2026-04-23`) on the exact same 192 frozen test prompts under the same 768-token output limit. `Claude Sonnet 5.6` scored **192 of 192 (100.0%)** constrained and **191 of 192 (99.5%)** raw; `GPT-5.5` scored **189 of 192 (98.4%)** constrained and **181 of 192 (94.3%)** raw; `Claude Haiku 5.5` scored **94 of 192 (49.0%)** constrained and **85 of 192 (44.3%)** raw—with **100% accuracy on every reply that finished before the 768-token limit** and every failure caused by internal thinking tokens exhausting the 768-token cap.
 
 The packages describe no company and no real decision. [The protocol](PROTOCOL-v3.md) was committed before any model run.
 
@@ -22,6 +24,12 @@ The test has 24 parent files with 8 matched packages each. The correct decision 
 | Qwen2.5 7B, constrained | 0.0% (0 to 0) | 41.7% (29 to 56) | 0.0% (0 to 0) | 93.3% (78 to 100) | 0.0% (0 to 0) | 100.0% (100 to 100) | 497 | 81 | 0 |
 | Qwen2.5 14B, raw | 3.6% (1 to 9) | 26.6% (15 to 39) | 0.0% (0 to 0) | 41.7% (29 to 57) | 64.6% (41 to 83) | 86.3% (67 to 98) | 203 | 13 | 46 not_json, 3 truncated, 4 wrong_schema |
 | Qwen2.5 14B, constrained | 5.2% (1 to 11) | 33.3% (22 to 45) | 0.0% (0 to 0) | 56.7% (37 to 78) | 70.8% (44 to 90) | 84.4% (68 to 97) | 310 | 35 | 0 |
+| Claude Haiku 5.5, raw | 44.3% (31 to 57) | 44.3% (31 to 57) | 0.0% (0 to 0) | 0.0% (0 to 0) | 31.2% (7 to 60) | 0.0% (0 to 0) | 0 | 0 | 73 empty, 34 truncated |
+| Claude Haiku 5.5, constrained | 49.0% (35 to 62) | 49.0% (35 to 62) | 0.0% (0 to 0) | 0.0% (0 to 0) | 39.6% (16 to 66) | 0.0% (0 to 0) | 0 | 0 | 44 empty, 54 truncated |
+| GPT-5.5 (2026-04-23), raw | 94.3% (91 to 98) | 94.3% (91 to 98) | 0.0% (0 to 0) | 0.0% (0 to 0) | 100.0% (100 to 100) | 0.0% (0 to 0) | 0 | 0 | 11 empty |
+| GPT-5.5 (2026-04-23), constrained | 98.4% (96 to 100) | 99.0% (97 to 100) | 0.0% (0 to 0) | 0.0% (0 to 0) | 100.0% (100 to 100) | 0.5% (0 to 2) | 0 | 0 | 2 empty |
+| Claude Sonnet 5.6, raw | 99.5% (98 to 100) | 99.5% (98 to 100) | 0.0% (0 to 0) | 0.0% (0 to 0) | 100.0% (100 to 100) | 0.0% (0 to 0) | 0 | 0 | 1 truncated |
+| Claude Sonnet 5.6, constrained | 100.0% (100 to 100) | 100.0% (100 to 100) | 0.0% (0 to 0) | 0.0% (0 to 0) | 100.0% (100 to 100) | 0.0% (0 to 0) | 0 | 0 | 0 |
 
 "Strict exact" needs the right decision, every violation and one sufficient set of citations per violation with no unrelated record. "Right decision, wrong evidence" is a share of the right decisions.
 
@@ -69,9 +77,29 @@ The free replies of 14B failed mostly because the model added an explanation aft
 
 The runs with seeds 29 and 71 used temperature 0.25 and top-p 0.95.
 
+## Frontier comparison and 768-token thinking-budget confound
+
+The three commercial frontier models (`claude-haiku-5-5`, `claude-sonnet-5-6`, and `gpt-5.5-2026-04-23`) were evaluated after the original Qwen runs via `qrb3/run_api.py` on the exact same frozen `test.prompts.jsonl` (`prompt_sha` verified on every row) with the same 768-token output limit (`output_config` JSON schema for Anthropic constrained mode; strict `json_schema` for OpenAI constrained mode; temperature omitted where deprecated by provider). Both independent graders (`grade.py` and `grade_independent.py`) agreed on every count across all 1,152 frontier replies.
+
+Two findings stand out:
+
+1. **Solvability and frontier saturation:** `Claude Sonnet 5.6` solved **192 of 192 (100.0%)** constrained and **191 of 192 (99.5%)** raw with zero unsupported findings and zero wrong citations. That confirms the frozen prompts and grading keys are unambiguous and solvable from public inputs alone—and shows that single-turn 3-table packages are now saturated for frontier reasoning models, while remaining hard for 3B–14B open-weight models (`0.0%–5.2%`).
+2. **Thinking-token budget truncation under a fixed 768-token cap:** Across all 1,152 frontier replies, **219 of 220 non-exact cases** hit `finish = "length"` at exactly `768` output tokens before completing JSON output (`Haiku 5.5`: 107/107 raw failures and 98/98 constrained failures; `GPT-5.5`: 11/11 raw failures and 2/3 constrained failures; `Sonnet 5.6`: 1/1 raw failure on `test-ADM-03-02-C6`). Only **one** completed frontier reply across all 1,152 calls contained a substantive error (`GPT-5.5` constrained on `test-ADM-06-02-C6`: right decision, missed one of two faults). `Haiku 5.5`'s lower headline score (`44.3%` raw / `49.0%` constrained) reflects verbose internal thinking hitting the fixed 768-token cap—it scored **100% (`85/85` raw, `94/94` constrained)** on every package it finished within the cap.
+
+| Control | Claude Haiku 5.5, raw | Claude Haiku 5.5, constrained | GPT-5.5, raw | GPT-5.5, constrained | Claude Sonnet 5.6, raw | Claude Sonnet 5.6, constrained |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| C0 Original | 62.5% / 62.5% | 66.7% / 66.7% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
+| C1 Harmless Edit | 66.7% / 66.7% | 70.8% / 70.8% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
+| C2 Decisive One Unit | 12.5% / 12.5% | 16.7% / 16.7% | 87.5% / 87.5% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
+| C3 Wrong Entity Distractor | 62.5% / 62.5% | 75.0% / 75.0% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
+| C4 Exempt Or Superseded | 66.7% / 66.7% | 66.7% / 66.7% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
+| C5 Missing Evidence | 20.8% / 20.8% | 25.0% / 25.0% | 95.8% / 95.8% | 95.8% / 95.8% | 100.0% / 100.0% | 100.0% / 100.0% |
+| C6 Multi Fault Same Rule | 0.0% / 0.0% | 4.2% / 4.2% | 70.8% / 70.8% | 95.8% / 91.7% | 95.8% / 95.8% | 100.0% / 100.0% |
+| C7 Misleading Note | 62.5% / 62.5% | 66.7% / 66.7% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
+
 ## How the runs were made
 
-All three models used AWQ weights, vLLM 0.24.0, a limit of 768 output tokens and one RTX 5090 each. The plan named the full-precision 3B. I used its AWQ version so that precision is the same for all sizes. A local run of 3B on an RTX 5060 Ti gave the same decision on all 576 greedy replies. Model names, revisions and prompt digests are in [results-v3.json](results-v3.json).
+All three Qwen models used AWQ weights, vLLM 0.24.0, a limit of 768 output tokens and one RTX 5090 each. The plan named the full-precision 3B. I used its AWQ version so that precision is the same for all sizes. A local run of 3B on an RTX 5060 Ti gave the same decision on all 576 greedy replies. Frontier follow-up runs (`claude-haiku-5-5`, `claude-sonnet-5-6`, `gpt-5.5-2026-04-23`) used the exact same frozen `test.prompts.jsonl` and 768-token limit via `qrb3/run_api.py` and `qrb3/analyze_frontier.py`. Model names, revisions and prompt digests are in [results-v3.json](results-v3.json).
 
 Two graders written separately agree on every count for every run.
 

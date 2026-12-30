@@ -5,3 +5,6 @@ __pycache__/
 runs/
 private/
 submission.json
+.env
+.env.*
+.handoff/
