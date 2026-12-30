@@ -42,7 +42,7 @@ def main():
     if not todo:
         return print("nothing left to run")
     llm = LLM(PINS[a.model], quantization="awq", max_model_len=a.context, gpu_memory_utilization=a.memory, seed=0,
-              enable_prefix_caching=False)
+              enable_prefix_caching=False, kernel_config=dict(enable_flashinfer_autotune=False))
     tok = llm.get_tokenizer()
     texts = {r["id"]: tok.apply_chat_template([{"role": "user", "content": r["prompt"]}], tokenize=False,
                                               add_generation_prompt=True) for r in rows}

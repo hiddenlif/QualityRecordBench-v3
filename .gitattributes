@@ -1,3 +1,4 @@
 development/* text eol=lf
 practice/*.json text eol=lf
 run_models.py text eol=lf
+qrb3/data/* text eol=lf
