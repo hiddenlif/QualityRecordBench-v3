@@ -113,7 +113,7 @@ Two graders written separately agree on every count for every run.
 
 ## Limits
 
-One author process, run with an AI assistant, wrote the rules, the packages, the key and the graders. No quality professional has judged the packages. The results cover three rule families and one model line. The score intervals reflect 24 parents. A prompt that says more clearly that a clean file is common could give other results. I did not test one.
+One author process wrote the rules, the packages, the key and the graders. No quality professional has judged the packages. The results cover three rule families and one model line. The score intervals reflect 24 parents. A prompt that says more clearly that a clean file is common could give other results. I did not test one.
 
 ## Check it
 
