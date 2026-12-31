@@ -644,6 +644,8 @@ def main() -> None:
         ("test/qwen72b/raw/0", "Qwen2.5 72B (Modal H100, raw)", "Qwen 72B", "qwen", "raw"),
         ("test/qwen72b/constrained/0", "Qwen2.5 72B (Modal H100, constrained)", "Qwen 72B", "qwen", "constrained"),
         ("test/r1_32b/raw/0", "DeepSeek-R1-Distill-Qwen-32B (Modal H100, 3072-tok raw)", "R1-Distill 32B", "frontier", "raw"),
+        ("test/qwq32b/raw/0", "QwQ-32B (Modal 2x H100 TP=2, 4k raw)", "QwQ-32B", "frontier", "raw"),
+        ("test/r1_llama70b/raw/0", "DeepSeek-R1-Distill-Llama-70B (Modal 2x H100 TP=2, 4k raw)", "R1-Llama 70B", "frontier", "raw"),
         ("test/claude-haiku-5-5/raw/0", "Claude Haiku 5.5 (raw)", "Haiku 5.5", "frontier", "raw"),
         ("test/claude-haiku-5-5/constrained/0", "Claude Haiku 5.5 (constrained)", "Haiku 5.5", "frontier", "constrained"),
         ("test/gpt-5-5/raw/0", "GPT-5.5 2026-04-23 (raw)", "GPT-5.5", "frontier", "raw"),

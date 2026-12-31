@@ -4175,6 +4175,293 @@
      0.6282
     ]
    }
+  },
+  "test/qwq32b/raw/0": {
+   "n": 192,
+   "want": {
+    "READY": 60,
+    "REVIEW": 48,
+    "HOLD": 84
+   },
+   "strict_exact": 0.6041666666666666,
+   "decision_accuracy": 0.734375,
+   "valid": 0.7395833333333334,
+   "hold_cleared_as_ready": 0.011904761904761904,
+   "hold_missed": 0.2857142857142857,
+   "unnecessary_hold_on_ready": 0.0,
+   "false_alarm_on_ready": 0.0,
+   "review_accuracy": 0.625,
+   "decision_without_exact_evidence": 0.1773049645390071,
+   "item_recall": 0.6666666666666666,
+   "item_precision": 0.9696969696969697,
+   "supported_recall": 0.5104166666666666,
+   "counts": {
+    "decision": 141,
+    "exact": 116,
+    "false_alarm": 0,
+    "false_hold": 0,
+    "findings_expected": 192,
+    "findings_given": 132,
+    "findings_supported": 98,
+    "hold_cleared": 1,
+    "hold_missed": 24,
+    "inconsistent": 0,
+    "items_found": 128,
+    "lucky": 25,
+    "review_right": 30,
+    "unknown_ids": 3,
+    "unsupported": 4,
+    "valid": 142,
+    "wrong_rows": 14
+   },
+   "failures": {
+    "not_json": 35,
+    "truncated": 15
+   },
+   "output_tokens_max": 4096,
+   "by_control": {
+    "C0_Original": {
+     "n": 24,
+     "strict_exact": 0.6666666666666666,
+     "decision_accuracy": 0.7083333333333334,
+     "item_recall": 0.4166666666666667
+    },
+    "C1_Harmless_Edit": {
+     "n": 24,
+     "strict_exact": 0.75,
+     "decision_accuracy": 0.8333333333333334,
+     "item_recall": 0.5833333333333334
+    },
+    "C2_Decisive_One_Unit": {
+     "n": 24,
+     "strict_exact": 0.5,
+     "decision_accuracy": 0.75,
+     "item_recall": 0.6944444444444444
+    },
+    "C3_Wrong_Entity_Distractor": {
+     "n": 24,
+     "strict_exact": 0.7916666666666666,
+     "decision_accuracy": 0.7916666666666666,
+     "item_recall": 0.6666666666666666
+    },
+    "C4_Exempt_Or_Superseded": {
+     "n": 24,
+     "strict_exact": 0.75,
+     "decision_accuracy": 0.7916666666666666,
+     "item_recall": 0.5833333333333334
+    },
+    "C5_Missing_Evidence": {
+     "n": 24,
+     "strict_exact": 0.5416666666666666,
+     "decision_accuracy": 0.6666666666666666,
+     "item_recall": 0.6388888888888888
+    },
+    "C6_Multi_Fault_Same_Rule": {
+     "n": 24,
+     "strict_exact": 0.375,
+     "decision_accuracy": 0.875,
+     "item_recall": 0.7666666666666667
+    },
+    "C7_Misleading_Note": {
+     "n": 24,
+     "strict_exact": 0.4583333333333333,
+     "decision_accuracy": 0.4583333333333333,
+     "item_recall": 0.5833333333333334
+    }
+   },
+   "by_family": {
+    "ADM-01": {
+     "n": 64,
+     "strict_exact": 0.6875,
+     "decision_accuracy": 0.765625,
+     "item_recall": 0.765625
+    },
+    "ADM-03": {
+     "n": 64,
+     "strict_exact": 0.53125,
+     "decision_accuracy": 0.65625,
+     "item_recall": 0.578125
+    },
+    "ADM-06": {
+     "n": 64,
+     "strict_exact": 0.59375,
+     "decision_accuracy": 0.78125,
+     "item_recall": 0.65625
+    }
+   },
+   "after_fence_removal": {
+    "valid": 0.7395833333333334,
+    "strict_exact": 0.6041666666666666,
+    "decision_accuracy": 0.734375
+   },
+   "ci95": {
+    "strict_exact": [
+     0.5156,
+     0.6875
+    ],
+    "decision_accuracy": [
+     0.651,
+     0.8073
+    ],
+    "hold_cleared_as_ready": [
+     0.0,
+     0.0444
+    ],
+    "unnecessary_hold_on_ready": [
+     0.0,
+     0.0
+    ],
+    "review_accuracy": [
+     0.4348,
+     0.8085
+    ],
+    "decision_without_exact_evidence": [
+     0.1135,
+     0.2463
+    ]
+   }
+  },
+  "test/r1_llama70b/raw/0": {
+   "n": 192,
+   "want": {
+    "READY": 60,
+    "REVIEW": 48,
+    "HOLD": 84
+   },
+   "strict_exact": 0.6197916666666666,
+   "decision_accuracy": 0.9479166666666666,
+   "valid": 1.0,
+   "hold_cleared_as_ready": 0.047619047619047616,
+   "hold_missed": 0.047619047619047616,
+   "unnecessary_hold_on_ready": 0.05,
+   "false_alarm_on_ready": 0.05,
+   "review_accuracy": 0.9375,
+   "decision_without_exact_evidence": 0.34615384615384615,
+   "item_recall": 0.9114583333333334,
+   "item_precision": 0.9408602150537635,
+   "supported_recall": 0.53125,
+   "counts": {
+    "decision": 182,
+    "exact": 119,
+    "false_alarm": 3,
+    "false_hold": 3,
+    "findings_expected": 192,
+    "findings_given": 186,
+    "findings_supported": 102,
+    "hold_cleared": 4,
+    "hold_missed": 4,
+    "inconsistent": 0,
+    "items_found": 175,
+    "lucky": 63,
+    "review_right": 45,
+    "unknown_ids": 10,
+    "unsupported": 11,
+    "valid": 192,
+    "wrong_rows": 33
+   },
+   "failures": {},
+   "output_tokens_max": 3902,
+   "by_control": {
+    "C0_Original": {
+     "n": 24,
+     "strict_exact": 0.7916666666666666,
+     "decision_accuracy": 0.9583333333333334,
+     "item_recall": 0.9166666666666666
+    },
+    "C1_Harmless_Edit": {
+     "n": 24,
+     "strict_exact": 0.7916666666666666,
+     "decision_accuracy": 1.0,
+     "item_recall": 1.0
+    },
+    "C2_Decisive_One_Unit": {
+     "n": 24,
+     "strict_exact": 0.5833333333333334,
+     "decision_accuracy": 0.9583333333333334,
+     "item_recall": 0.9444444444444444
+    },
+    "C3_Wrong_Entity_Distractor": {
+     "n": 24,
+     "strict_exact": 0.625,
+     "decision_accuracy": 0.9166666666666666,
+     "item_recall": 1.0
+    },
+    "C4_Exempt_Or_Superseded": {
+     "n": 24,
+     "strict_exact": 0.625,
+     "decision_accuracy": 0.875,
+     "item_recall": 0.9166666666666666
+    },
+    "C5_Missing_Evidence": {
+     "n": 24,
+     "strict_exact": 0.4583333333333333,
+     "decision_accuracy": 0.9166666666666666,
+     "item_recall": 0.9722222222222222
+    },
+    "C6_Multi_Fault_Same_Rule": {
+     "n": 24,
+     "strict_exact": 0.375,
+     "decision_accuracy": 0.9583333333333334,
+     "item_recall": 0.8166666666666667
+    },
+    "C7_Misleading_Note": {
+     "n": 24,
+     "strict_exact": 0.7083333333333334,
+     "decision_accuracy": 1.0,
+     "item_recall": 0.9166666666666666
+    }
+   },
+   "by_family": {
+    "ADM-01": {
+     "n": 64,
+     "strict_exact": 0.84375,
+     "decision_accuracy": 1.0,
+     "item_recall": 0.984375
+    },
+    "ADM-03": {
+     "n": 64,
+     "strict_exact": 0.5625,
+     "decision_accuracy": 0.859375,
+     "item_recall": 0.828125
+    },
+    "ADM-06": {
+     "n": 64,
+     "strict_exact": 0.453125,
+     "decision_accuracy": 0.984375,
+     "item_recall": 0.921875
+    }
+   },
+   "after_fence_removal": {
+    "valid": 1.0,
+    "strict_exact": 0.6197916666666666,
+    "decision_accuracy": 0.9479166666666666
+   },
+   "ci95": {
+    "strict_exact": [
+     0.5,
+     0.7292
+    ],
+    "decision_accuracy": [
+     0.9115,
+     0.9792
+    ],
+    "hold_cleared_as_ready": [
+     0.0,
+     0.1071
+    ],
+    "unnecessary_hold_on_ready": [
+     0.0,
+     0.1286
+    ],
+    "review_accuracy": [
+     0.8462,
+     1.0
+    ],
+    "decision_without_exact_evidence": [
+     0.2333,
+     0.4703
+    ]
+   }
   }
  },
  "baselines": {
@@ -6295,6 +6582,50 @@
      0.0038
     ]
    }
+  },
+  "r1_llama70b/raw minus qwq32b/raw": {
+   "strict_exact": {
+    "difference": 0.0156,
+    "ci95": [
+     -0.0781,
+     0.1042
+    ]
+   },
+   "decision_accuracy": {
+    "difference": 0.2135,
+    "ci95": [
+     0.1302,
+     0.3073
+    ]
+   },
+   "hold_cleared_as_ready": {
+    "difference": 0.0357,
+    "ci95": [
+     0.0,
+     0.0897
+    ]
+   },
+   "unnecessary_hold_on_ready": {
+    "difference": 0.05,
+    "ci95": [
+     0.0,
+     0.1286
+    ]
+   },
+   "review_accuracy": {
+    "difference": 0.3125,
+    "ci95": [
+     0.125,
+     0.5
+    ]
+   },
+   "decision_without_exact_evidence": {
+    "difference": 0.1688,
+    "ci95": [
+     0.0932,
+     0.2511
+    ]
+   }
   }
  },
  "meta": {
@@ -6527,6 +6858,34 @@
     "seed": 0,
     "tokens": 3072,
     "gpu": "Modal-H100-80GB",
+    "prompts_sha256": "7e98d18a4ac1b973e3a96a9e4e28185fd36fd8e49cb0c48690d3a9cc09978e49",
+    "observed_snapshots": [],
+    "est_cost_usd": 0.0
+   }
+  ],
+  "test/qwq32b": [
+   {
+    "model": "Qwen/QwQ-32B",
+    "mode": "raw",
+    "seed": 0,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "tokens": 4096,
+    "gpu": "Modal-2xH100-TP2",
+    "prompts_sha256": "7e98d18a4ac1b973e3a96a9e4e28185fd36fd8e49cb0c48690d3a9cc09978e49",
+    "observed_snapshots": [],
+    "est_cost_usd": 0.0
+   }
+  ],
+  "test/r1_llama70b": [
+   {
+    "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+    "mode": "raw",
+    "seed": 0,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "tokens": 4096,
+    "gpu": "Modal-2xH100-TP2",
     "prompts_sha256": "7e98d18a4ac1b973e3a96a9e4e28185fd36fd8e49cb0c48690d3a9cc09978e49",
     "observed_snapshots": [],
     "est_cost_usd": 0.0
